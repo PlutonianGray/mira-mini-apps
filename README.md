@@ -1,19 +1,25 @@
 # Mira Mini Apps
 
-> [!WARNING]
-> **All downloads are paused as of December 14, 2026.** The previous builds are incompatible with Mira’s updated SDK. Please skip older copies, including files from the commit history.
+## Fleet Grid is available
 
-I’ve removed the app files and the old installation instructions while I migrate these community projects to the new SDK. I’ll post updated builds here as I verify them on the glasses. There’s no release date yet.
+[Download Fleet Grid](https://raw.githubusercontent.com/PlutonianGray/mira-mini-apps/main/Fleet_Grid_WASM.html)
 
-If you already have an app installed, removing its download from GitHub won’t change your installation. Deleting the app from Mira also deletes its saved data, so keep that in mind if you want to preserve your progress or settings.
+Fleet Grid is a 10×10 naval strategy game for Mira smart glasses. Aim with your head or swipe to select a cell, tap to fire, and hold to recenter. The phone companion shows your fleet and provides alternate controls.
 
-## Affected apps
+This build uses the updated Mira SDK, passed `cargo mira check`, and was tested on physical Mira glasses.
+
+### Install or update
+
+Save the HTML file to Files on your iPhone. In MIRA, go to **Apps → Build your own app → Add app → Choose file → Install**. If you already have Fleet Grid installed, long-press its tile and choose **Update App**.
+
+## Other downloads are paused
+
+The following 11 downloads remain paused while they’re migrated and tested with the updated Mira SDK. Please avoid installing older builds from the commit history.
 
 **Games**
 
 - Alien Defense
 - Alpine Ziggy 1
-- Fleet Grid
 - Lunar Descent
 - Minesweeper
 - SoliMira
